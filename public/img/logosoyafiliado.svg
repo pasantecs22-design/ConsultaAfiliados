@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <circle cx="150" cy="150" r="140" fill="#f1d27a" stroke="#b8892a" stroke-width="12"/>
+  <circle cx="150" cy="150" r="110" fill="none" stroke="#000000" stroke-width="6"/>
+  <text x="150" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#000000">SOY</text>
+  <rect x="45" y="160" width="210" height="45" rx="6" fill="#d1a13b"/>
+  <text x="150" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#1e4a7b">AFILIADO</text>
+</svg>
