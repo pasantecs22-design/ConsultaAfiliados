@@ -87,7 +87,7 @@ class Conectar
 
     public static function ruta()
     {
-        return "/consultafiliados/";
+        return '/consultafiliados/';
     }
 }
 
@@ -99,7 +99,7 @@ class Conectar_Api_Sii
     protected function conexion()
     {
         $host = get_env_value('DB_API_HOST', '127.0.0.1');
-        $name = get_env_value('DB_API_NAME', 'db_api_sii');
+        $name = get_env_value('DB_API_NAME', 'cccasanareco_service_sii');
         $user = get_env_value('DB_API_USER');
         $pass = get_env_value('DB_API_PASS');
 
@@ -131,6 +131,6 @@ class Conectar_Api_Sii
 
     public static function ruta()
     {
-        return "/consultafiliados/";
+        return "/";
     }
 }

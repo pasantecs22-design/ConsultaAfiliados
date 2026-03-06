@@ -4,3 +4,17 @@ vendor/
 node_modules/
 .DS_Store
 Thumbs.db
+# Ignorar logs de Laragon y PHP
+storage/logs/*.log
+storage/logs/*.json
+php_error.log
+
+# Ignorar configuraciones sensibles (Base de datos)
+config/conexion.php
+
+# Ignorar carpetas de dependencias (si usas Composer)
+/vendor/
+
+# Archivos temporales de sistema
+.DS_Store
+Thumbs.db

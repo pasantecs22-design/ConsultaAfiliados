@@ -1,3 +1,10 @@
+const BASE_URL = (document.body && document.body.dataset && document.body.dataset.baseUrl) ? document.body.dataset.baseUrl : '/';
+function apiUrl(path) {
+    // normaliza y concatena sin duplicar barras
+    const base = BASE_URL.endsWith('/') ? BASE_URL : BASE_URL + '/';
+    return base + path.replace(/^\/+/, '');
+}
+
 const buttons = document.querySelectorAll(".card-buttons button");
 const sections = document.querySelectorAll(".card-section");
 const card = document.querySelector(".card");
@@ -30,7 +37,7 @@ $(document).ready(function () {
             return;
         }
         $.ajax({
-            url: '../../controller/afiliadoController.php?op=consultafiliado',
+            url: apiUrl('controller/afiliadoController.php?op=consultafiliado'),
             type: 'POST',
             data: { searchmatafiliado: searchmatafiliado },
             dataType: 'json',
